@@ -1,0 +1,132 @@
+id,data,cliente_id,tipo,valor,descricao,categoria
+1,2026-02-07,CLI006,debito,106.71,Internet fibra,conta
+2,2025-08-08,CLI001,credito,498.62,Reembolso despesas,reembolso
+3,2025-06-23,CLI009,debito,189.39,Conta de luz,conta
+4,2026-01-07,CLI001,debito,43.07,Streaming,assinatura
+5,2026-05-11,CLI005,debito,209.89,Farmácia,compra
+,2025-08-05,CLI003,credito,4776.32,Salário mensal 2025-08,salario
+7,2026-03-06,CLI008,debito,128.62,Internet fibra,conta
+8,2026-04-05,CLI001,debito,397.58,Transferência Pix,transferencia
+9,2025-08-14,CLI010,debito,306.61,Compra online,compra
+10,2026-01-06,CLI001,debito,82.14,Uber/99,transporte
+11,2025-10-24,CLI008,credito,370.89,Rendimento aplicação,investimento
+12,2025-09-20,CLI002,debito,486.33,Transferência Pix,transferencia
+13,2025-09-22,CLI002,credito,1038.48,Pix recebido,transferencia
+14,2026-05-05,CLI004,credito,3538.42,Salário mensal 2026-05,salario
+15,2025-10-31,CLI009,debito,100.56,Academia,assinatura
+16,2025-07-06,CLI006,debito,100.73,Restaurante,compra
+17,2025-07-27,CLI010,debito,55.32,Streaming,assinatura
+18,2026-03-18,CLI001,debito,169.77,Transferência Pix,transferencia
+19,2025-12-22,CLI002,credito,111.52,Reembolso despesas,reembolso
+20,2026-02-14,CLI005,credito,18750.00,Venda equipamento,venda
+21,2025-12-14,CLI007,debito,121.40,Restaurante,compra
+22,2026-03-23,CLI006,debito,140.81,Conta de luz,conta
+23,2026-03-03,CLI007,credito,511.26,Reembolso despesas,reembolso
+24,2025-12-28,CLI007,debito,298.05,Conta de luz,conta
+25,2026-03-09,CLI002,credito,3169.14,Freelance projeto,salario
+26,2025-11-05,CLI004,credito,5437.91,Salário mensal 2025-11,salario
+27,2025-09-25,CLI005,debito,673.56,Plano de saúde,saude
+28,2025-09-03,,debito,200.00,Sem cliente,transferencia
+29,2026-05-11,CLI001,debito,373.06,Plano de saúde,saude
+30,2025-06-25,CLI003,credito,1062.30,Pix recebido,transferencia
+31,2025-07-09,CLI008,debito,159.12,Farmácia,compra
+32,2025-06-02,CLI001,debito,148.69,Transferência Pix,transferencia
+33,2026-01-16,CLI009,debito,647.20,Compra online,compra
+34,2025-09-17,CLI005,debito,2362.40,Aluguel,moradia
+35,2026-04-29,CLI007,debito,767.97,Plano de saúde,saude
+36,2026-04-09,CLI003,debito,153.42,Conta de água,conta
+37,2025-11-09,CLI007,debito,12450.75,Pagamento fornecedor,transferencia
+38,2025-06-19,CLI005,debito,2152.26,Aluguel,moradia
+39,2026-02-05,CLI005,debito,119.50,Farmácia,compra
+40,2025-11-07,CLI009,debito,98.26,Academia,assinatura
+XYZ,2025-11-19,CLI004,debito,55.90,Conta de água,conta
+42,2026-05-06,CLI010,debito,157.38,Internet fibra,conta
+43,2025-09-21,CLI003,credito,2876.24,Freelance projeto,salario
+44,2025-07-12,CLI002,debito,abc,Erro de sistema,compra
+45,2025-10-29,CLI010,debito,173.37,Conta de água,conta
+46,2025-11-19,CLI008,debito,204.16,Compra online,compra
+47,2025-12-27,CLI001,debito,765.74,Plano de saúde,saude
+48,2026-04-13,CLI001,credito,781.22,Venda Mercado Livre,venda
+49,2026-02-05,CLI010,credito,3103.34,Salário mensal 2026-02,salario
+50,2025-08-05,CLI009,debito,116.69,Conta de água,conta
+51,2025-06-17,CLI010,debito,58.32,Conta de água,conta
+52,2025-10-30,CLI009,debito,264.93,Conta de luz,conta
+53,2026-04-30,CLI001,debito,10500.00,Compra veículo entrada,compra
+54,2025-12-26,CLI002,debito,162.11,Posto de gasolina,compra
+55,2026-04-26,CLI007,debito,322.65,Posto de gasolina,compra
+56,2025-06-22,CLI009,credito,133.03,Venda Mercado Livre,venda
+57,2025-06-08,CLI004,debito,99.77,Internet fibra,conta
+58,2025-06-04,CLI002,debito,200.18,Posto de gasolina,compra
+59,2025-07-04,CLI007,debito,356.25,Plano de saúde,saude
+60,2026-04-29,CLI007,debito,94.13,Supermercado,compra
+61,2025-07-19,CLI004,debito,165.35,Restaurante,compra
+62,2025-07-23,CLI002,debito,132.64,Internet fibra,conta
+63,2025-10-29,CLI005,debito,79.30,Restaurante,compra
+64,2025-09-05,CLI001,credito,5986.08,Salário mensal 2025-09,salario
+65,2026-01-22,CLI008,debito,0,Valor zero,conta
+66,2025-12-19,CLI006,estorno,320.00,Tipo não suportado,compra
+67,2026-01-09,CLI008,debito,81.33,Farmácia,compra
+68,2026-02-19,CLI009,debito,252.22,Compra online,compra
+69,2025-07-05,CLI006,credito,5935.73,Salário mensal 2025-07,salario
+70,2025-08-06,CLI008,debito,102.43,Conta de água,conta
+71,2025-12-05,CLI002,credito,5238.24,Salário mensal 2025-12,salario
+72,2026-03-08,CLI009,credito,-150.00,Valor negativo,reembolso
+73,2025-08-08,CLI009,credito,2116.93,Freelance projeto,salario
+74,2026-02-27,CLI009,debito,2014.60,Aluguel,moradia
+75,2025-11-03,CLI009,debito,159.02,Posto de gasolina,compra
+76,2025-11-26,CLI007,debito,102.33,Academia,assinatura
+77,2026-04-05,CLI010,credito,4844.34,Salário mensal 2026-04,salario
+78,2026-01-28,CLI003,credito,49.46,Rendimento aplicação,investimento
+79,2026-01-02,CLI006,debito,346.30,Plano de saúde,saude
+80,2026-05-12,CLI009,debito,117.98,Internet fibra,conta
+81,2025-08-13,CLI008,debito,99.00,Academia,assinatura
+82,2025-09-04,CLI005,debito,216.08,Posto de gasolina,compra
+83,2026-03-05,CLI002,credito,6274.04,Salário mensal 2026-03,salario
+84,12/10/2025,CLI004,credito,850.00,Data errada,salario
+85,2026-03-01,CLI006,credito,480.98,Reembolso despesas,reembolso
+86,2026-03-18,CLI001,credito,3003.79,Freelance projeto,salario
+87,2026-04-30,CLI004,credito,3093.82,Freelance projeto,salario
+88,2026-01-22,CLI008,debito,391.21,Plano de saúde,saude
+89,2026-01-22,CLI004,credito,193.62,Rendimento aplicação,investimento
+90,2025-08-08,CLI006,debito,707.71,Plano de saúde,saude
+91,2026-02-09,CLI003,debito,80.13,Uber/99,transporte
+92,2026-13-01,CLI010,debito,99.90,Mês inexistente,assinatura
+93,2026-04-29,CLI006,credito,189.24,Reembolso despesas,reembolso
+94,2025-11-11,CLI001,credito,272.97,Rendimento aplicação,investimento
+95,2025-08-09,CLI002,debito,64.84,Farmácia,compra
+96,2025-07-28,CLI004,credito,392.59,Rendimento aplicação,investimento
+97,2026-01-05,CLI003,credito,4202.20,Salário mensal 2026-01,salario
+98,2025-09-01,CLI005,debito,2363.45,Aluguel,moradia
+99,2026-02-01,CLI009,debito,33.85,Uber/99,transporte
+100,2025-11-22,CLI006,debito,115.26,Farmácia,compra
+101,2025-10-18,CLI009,debito,603.54,Supermercado,compra
+102,2025-11-15,CLI002,debito,30.10,Uber/99,transporte
+103,2026-05-08,CLI001,debito,137.50,Conta de água,conta
+104,2025-09-27,CLI009,debito,44.26,Streaming,assinatura
+105,2025-12-18,CLI008,debito,126.54,Conta de luz,conta
+106,2025-09-17,CLI002,debito,576.20,Supermercado,compra
+107,2025-08-22,CLI003,credito,15000.00,Transferência recebida valor alto,transferencia
+108,2025-07-22,CLI004,credito,482.00,Reembolso despesas,reembolso
+109,2026-02-01,CLI008,credito,287.10,Rendimento aplicação,investimento
+110,2025-10-05,CLI003,credito,4183.48,Salário mensal 2025-10,salario
+111,2026-01-08,CLI010,debito,434.41,Compra online,compra
+112,2025-10-16,CLI001,debito,122.44,Posto de gasolina,compra
+113,2026-05-02,CLI002,debito,131.76,Internet fibra,conta
+114,2025-06-09,CLI003,debito,152.44,Posto de gasolina,compra
+115,2025-11-08,CLI002,credito,550.82,Reembolso despesas,reembolso
+116,2025-10-25,CLI003,debito,379.06,Plano de saúde,saude
+117,2025-08-29,CLI006,debito,184.27,Compra online,compra
+118,2026-02-04,CLI002,debito,397.15,Compra online,compra
+119,2026-05-04,CLI007,debito,77.66,Uber/99,transporte
+120,2026-03-17,CLI008,debito,107.58,Internet fibra,conta
+121,2026-03-05,CLI005,debito,449.61,Plano de saúde,saude
+122,2026-02-08,CLI006,credito,142.54,Rendimento aplicação,investimento
+123,2025-12-06,CLI007,debito,115.71,Conta de água,conta
+124,2026-04-22,CLI002,debito,99.21,Conta de água,conta
+125,2026-05-24,CLI006,debito,115.73,Restaurante,compra
+126,2025-12-15,CLI009,credito,62.10,Rendimento aplicação,investimento
+127,2025-06-05,CLI002,credito,2892.54,Salário mensal 2025-06,salario
+128,2026-05-12,CLI005,debito,2166.70,Aluguel,moradia
+129,2025-07-26,CLI001,debito,141.08,Internet fibra,conta
+130,2025-12-09,CLI008,debito,222.39,Supermercado,compra
+131,2025-10-28,CLI010,debito,42.89,Uber/99,transporte
